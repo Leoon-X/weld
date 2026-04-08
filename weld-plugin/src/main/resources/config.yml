@@ -1,0 +1,22 @@
+# ==========================================================================
+#  Weld configuration
+#  https://github.com/Leoon-X/weld
+#
+#  Weld is a DEVELOPMENT tool. Do not run it on a production server.
+# ==========================================================================
+
+# Master switch. Set to false to disable Weld without removing the plugin.
+enabled: true
+
+# Log a short console message every time a plugin is reloaded.
+broadcast-reloads: true
+
+# Debounce for the file watcher, in milliseconds.
+# Lower = more responsive, higher = less chance of double-triggering on
+# rapid saves from an IDE that writes files in multiple steps.
+debounce-ms: 400
+
+# How long (ms) to wait for a file's size to stop changing before treating
+# it as "done being written". Increase if you see reloads happen on
+# half-written JARs over slow network filesystems.
+stability-delay-ms: 200

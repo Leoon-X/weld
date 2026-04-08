@@ -1,0 +1,20 @@
+name: Weld
+version: '${version}'
+main: dev.leoon.weld.WeldPlugin
+api-version: '1.20'
+author: Leoon-X
+description: Hot-reload your plugins without restarting the server.
+website: https://github.com/Leoon-X/weld
+load: STARTUP
+
+commands:
+  weld:
+    description: Weld control command
+    usage: /weld <status|reload|list|version>
+    permission: weld.admin
+    aliases: [hotplug]
+
+permissions:
+  weld.admin:
+    description: Full access to Weld commands
+    default: op
